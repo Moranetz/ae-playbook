@@ -29,7 +29,7 @@ You have a call with a buyer on Thursday and you've never sold anything. Start w
 
 ## What the research says
 
-I searched 11,785 research records for studies of 39 sales techniques. For 15 of them I found none, including the summary close and SPIN's best-known questions. That doesn't mean they fail. It means "research shows" is the wrong way to teach them.
+I searched 11,785 research records for studies of 39 sales techniques. For eight of them, two searches found no direct test. SPIN's best-known questions are among the eight. That doesn't mean they fail, and it doesn't mean nobody has tested them: my search also missed studies it should have found.
 
 The list and the method are in [closing-evidence-atlas](https://github.com/Moranetz/closing-evidence-atlas). It counts likely studies, judged from titles and abstracts.
 
