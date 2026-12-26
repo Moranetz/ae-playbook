@@ -8,7 +8,7 @@
 
 | Framework | Author | Year | Core move | Empirical status |
 | --- | --- | --- | --- | --- |
-| **SPIN** | Neil Rackham | 1988 | Situation → Problem → Implication → Need-payoff question cadence | Rackham's IBM-era observational data is the original evidence base. Implication and Need-payoff are classified as empirical deserts in the peer-reviewed RCT literature (Atlas Stage-1 finding) |
+| **SPIN** | Neil Rackham | 1988 | Situation → Problem → Implication → Need-payoff question cadence | Rackham's IBM-era observational data is the original evidence base. Two Atlas searches found no direct test of the implication or need-payoff questions |
 | **Sandler** | David Sandler | 1996 | "Pain funnel" — progressive cost-articulation questions | No peer-reviewed RCT evidence. Strong practitioner-consensus track record over 30+ years |
 | **Voss / Black Swan** | Chris Voss | 2016 | Calibrated open-ended questions, labels, mirrors, accusation audits | Originates in hostage-negotiation case study, not commercial sales RCTs. Mechanism (open-ended-question lift on substantive-reply rate) has adjacent-literature support in motivational interviewing |
 | **Challenger** | Dixon & Adamson | 2011 | Teach → Tailor → Take Control. Commercial-insight question pattern | CEB / Gartner survey data backs the framework. No published RCT |
@@ -25,7 +25,7 @@ SPIN is the framework of choice when:
 
 SPIN's weakness is **call rhythm.** Done badly, the Situation → Problem → Implication → Need-payoff cadence reads as a four-act play, which lowers the buyer's perceived spontaneity of the conversation and shifts the credibility appraisal toward "scripted vendor."
 
-The Atlas reads SPIN's most-cited moves (Implication, Need-payoff) as empirical deserts — zero peer-reviewed RCTs in 30+ years of academic publication. This is not evidence that the moves don't work; it is evidence that the academic literature has not yet asked. The operator-evidence base (Rackham's IBM data, three decades of practitioner consensus) is strong enough to use the move; the absence of RCT evidence is a flag to use the move with appropriate humility, not to discard it.
+Two Atlas searches found no direct test of SPIN's best-known questions (implication and need-payoff). That doesn't show they fail. Rackham's evidence comes from watching sales calls, so treat the questions as a good guess and see what happens in your own calls.
 
 ---
 
@@ -91,8 +91,8 @@ The hybrid is what experienced AEs run by year three regardless of which framewo
 
 The [closing-evidence-atlas](https://github.com/Moranetz/closing-evidence-atlas) is currently at Phase 1 + Phase 2 pilot + Phase 3 pilot. When the full meta-analysis completes, three findings will materially update this document:
 
-- **Which of the SPIN moves survive Bayesian random-effects pooling.** If Implication has even 5 eligible studies and credibly excludes zero in 80%+ of multiverse specifications, the empirical-desert classification is downgraded and the move's evidence base materially improves.
-- **Whether anchoring (Voss's range-anchor move) survives.** The Atlas Phase-2 pilot has anchoring at μ = 0.439, 95% CrI [0.043, 0.723], P(μ>0) = 0.98 — but with k=2. Scaling to k=10+ will resolve the uncertainty.
-- **Whether the framing techniques (gain-framing, loss-framing) survive publication-bias adjustment** (Egger, PET-PEESE, three-parameter selection). The framing literature is large but has known publication-bias issues; the bias-adjusted estimates will be a more honest input to the framework above than the raw pooled estimates.
+- **Which of the SPIN moves survive Bayesian random-effects pooling.** If Implication has even 5 eligible studies and credibly excludes zero in 80%+ of multiverse specifications, the evidence for the move gets much better.
+- **Whether anchoring (Voss's range-anchor move) survives.** The study's first effect sizes, including anchoring, were withdrawn in December 2026. It has to be redone before it can answer this.
+- **Whether the framing techniques (gain-framing, loss-framing) survive publication-bias adjustment** (Egger, PET-PEESE, three-parameter selection). The first pooled framing results are withdrawn too, because they counted the same studies for both sides.
 
 When those results land, the framework in this document gets revised against them. That is the whole point of the audit.

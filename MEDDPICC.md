@@ -73,7 +73,7 @@ The metric appraisal also tells you whether the deal is **owned** or **orphan.**
 
 **The question.** What is the procurement / legal / security process the deal has to go through, and how long does it take?
 
-**The mechanism.** Paper process is the most-underestimated source of deal-slippage in B2B sales. AEs forecasting closes in the current quarter who have not mapped paper process slip an average of 6-8 weeks because procurement / security / legal cycles run their own clocks independent of the buyer's commercial intent.
+**The mechanism.** Paper process is the most-underestimated source of deal-slippage in B2B sales. A close date set without mapping it tends to slip, because procurement / security / legal cycles run their own clocks independent of the buyer's commercial intent.
 
 **Discovery question.** *"Once you've decided to move forward, what does the actual procurement / legal / security path look like? How long does it typically take at [COMPANY]?"*
 

@@ -62,7 +62,7 @@ Read this library with the same epistemic discount you apply to any practitioner
 | 17 | *"Who else has been thinking about [problem]?"* | Surfaces the multi-threading map. "Thinking about" is softer than "deciding on," which gets you broader naming |
 | 18 | *"What would make this a 'no' for [other stakeholder]?"* | Pre-mortem from a specific stakeholder's perspective. Forces the buyer to articulate the blockers they already know but haven't surfaced |
 | 19 | *"If we were sitting here in 90 days and this hadn't moved, what's the most likely reason?"* | The full pre-mortem (Klein 2007). Highest content-density question in this entire library |
-| 20 | *"What does the actual procurement path look like at [company]?"* | Surfaces the cycle-time pressures. AEs underestimate procurement timelines by ~40% on average; this question is the corrective |
+| 20 | *"What does the actual procurement path look like at [company]?"* | Surfaces the cycle-time pressures. Procurement usually takes longer than the seller expects; this question finds out how long |
 | 21 | *"What's worked the last time [company] bought something like this?"* | Past-pattern question. Their last vendor-buy pattern is the strongest predictor of this vendor-buy pattern |
 | 22 | *"What's the smallest version of [solution] that would prove this is worth doing?"* | Surfaces the actual evaluation criterion. Often dramatically smaller than the buyer's stated full-scope ask, which speeds the close |
 

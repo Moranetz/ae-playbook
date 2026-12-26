@@ -12,7 +12,7 @@ In sales, the canonical deployment is at the start of a stalled-deal recovery ca
 
 > *"You probably think we've been chasing this too aggressively. You might be thinking the price is high. You might be thinking we don't actually understand your environment as well as we claim. Some of that might be fair. Before we go anywhere, I want to know which of those — if any — is actually live for you."*
 
-The move sounds vulnerable. It is also empirically the strongest single move available in a stalled-recovery context, for reasons the mechanism literature explains.
+The move sounds vulnerable. I found no experiment testing it in a stalled sale. The case for it rests on the related research below.
 
 ---
 

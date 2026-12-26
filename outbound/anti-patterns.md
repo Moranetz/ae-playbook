@@ -8,7 +8,7 @@
 
 **The move.** *"Hi [NAME], I saw your post on [PLATFORM] about [TOPIC]. Loved it!"*
 
-**Why it fails.** The relevance appraisal completes in 0.4 seconds. The reader's brain runs *"what about it?"* and finds nothing. Boilerplate praise is read as automation regardless of whether it was automated. The credibility appraisal collapses on the second line.
+**Why it fails.** The reader decides quickly whether this is relevant. The reader's brain runs *"what about it?"* and finds nothing. Boilerplate praise is read as automation regardless of whether it was automated. The credibility appraisal collapses on the second line.
 
 **What to do instead.** If you reference a post, the next sentence must include a specific phrase from the post that you would only know if you read it. The opener is the credibility-deposit; the second sentence is the proof.
 
@@ -18,7 +18,7 @@
 
 **The move.** *Subject: Quick question.*
 
-**Why it fails.** Triggers the threat appraisal — every recipient has been ambushed by a "quick question" that turned out to be a 30-minute ask. The reader's prior on "quick question" emails is now strongly negative. Open rates for "quick question" subjects have collapsed across industries (any modern outbound tool's benchmark data shows this).
+**Why it fails.** Triggers the threat appraisal — every recipient has been ambushed by a "quick question" that turned out to be a 30-minute ask. The reader's prior on "quick question" emails is now strongly negative.
 
 **What to do instead.** Name the actual thing in the subject. *"[Specific metric] question — saw [public signal]"* gives the reader enough to decide whether to open without feeling lured.
 
@@ -90,10 +90,10 @@
 
 **Why it fails.** Three ways. (a) The buyer knows the call will not be 5 minutes; the minimization is a lie and reads as one. (b) Even if it were 5 minutes, that's not enough time for the buyer to extract value, so the implied promise is "5 minutes for *my* benefit, not yours." (c) The minimization is a small reactance trigger — *if it's only 5 minutes, why are you asking for it so insistently?*
 
-**What to do instead.** Ask for the real time it takes — 15, 20, or 25 minutes — and frame the substance. *"15 minutes on the [specific mechanism] would probably be worth it"* outperforms *"5 minutes to chat"* on every metric.
+**What to do instead.** Ask for the real time it takes — 15, 20, or 25 minutes — and frame the substance. *"15 minutes on the [specific mechanism] would probably be worth it"* is honest about the time and says what the buyer gets.
 
 ---
 
-## Pattern recognition for hire
+## If you're hiring your first salesperson
 
-If you're screening AE candidates, the strongest single signal in their email samples is **how many of these anti-patterns they avoid by default**. Most candidates have not internalized the mechanism behind why each one fails; they've just absorbed that the moves "feel off." The mechanism-literate operator can defend a move under cross-examination and abandon a move whose mechanism dissolves.
+Ask for five cold emails they really sent and read them against this list. Then pick one move they used and ask why it works. Someone who knows can defend it, and will drop it when you show them the reason doesn't hold.

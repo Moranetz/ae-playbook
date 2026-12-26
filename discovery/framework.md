@@ -6,7 +6,7 @@
 
 ## The frame
 
-Discovery is where the deal is won or lost. The closing literature has 39 named techniques and 15 empirical deserts ([Atlas, 2026](https://github.com/Moranetz/closing-evidence-atlas)). The discovery literature is less complete — but every empirical pattern in the closing literature traces upstream to a discovery decision. **The close executes; discovery decides.**
+Discovery is where the deal is won or lost. I looked for studies of 39 named closing techniques ([Atlas, 2026](https://github.com/Moranetz/closing-evidence-atlas)). For eight of them, two searches have found no direct test yet. **The close executes; discovery decides.**
 
 A discovery call is not "information-gathering." Information-gathering is what marketing does. Discovery is **forced asymmetric understanding** — by the end of the call, the AE must know things about the buyer's environment that the buyer themselves had not articulated until your questions surfaced them.
 
@@ -48,7 +48,7 @@ The four phases below are the structural backbone. Within each, specific questio
 
 **Mechanism note.** The Implication question is doing two things at once. First, it surfaces the prospect's own latent estimate of the cost — they've often never articulated this number to themselves before, and the articulation is what creates the felt urgency. Second, it transfers the cost-articulation from you to them, which inoculates the cost claim against the buyer's later devaluation (which would happen if you stated the cost directly).
 
-This is the empirical-desert problem the [Atlas](https://github.com/Moranetz/closing-evidence-atlas) flags: SPIN Implication and SPIN Need-payoff are both classified as empirical deserts in the peer-reviewed literature. They are taught in every commercial sales-training program. The literature does not yet have a randomized test of the technique versus a control. Read the move with appropriate epistemic discount — but the operator-level evidence (Rackham's IBM-era data, decades of practitioner consensus) is consistent enough that the absence of academic replication is more about how social-psych chose to scope its experiments than about whether the move works.
+Two searches for the [Atlas](https://github.com/Moranetz/closing-evidence-atlas) found no direct test of SPIN's implication or need-payoff questions. They are taught in every commercial sales-training program. The best evidence is Rackham's own observation of sales calls, which can't show the questions caused the sale. The searches covered titles and abstracts, so a test may exist that they missed.
 
 **The structural pattern.** Pick the top 1-2 Phase-1 pains. For each, run *Implication → Implication → Pain-funnel*. Three turns per pain. If the buyer is articulating cost themselves by the third turn, the phase is doing its job. If you're stating cost to them, the phase has failed.
 
@@ -68,7 +68,7 @@ This is the empirical-desert problem the [Atlas](https://github.com/Moranetz/clo
 - *Timeline-projection questions* (Sandler). "Where do you see this in 6 months if it stays the way it is now?"
 - *Loss-framing questions* (Cialdini-adjacent, Kahneman & Tversky 1979 prospect theory). "What's the version of this where it gets worse before it gets better?"
 
-**Mechanism note.** Loss-framing outperforms gain-framing in the empirical literature for compliance-with-difficult-decisions (the Atlas Phase-2 pilot shows gain-framing posterior median = 0.539, but loss-framing is the dominant academic technique in compliance contexts — see Levin et al. 1998 and downstream meta-analyses). The cost-of-inaction phase is where loss-framing applies cleanly because the buyer is already running an internal cost-comparison; you're scoping the comparison, not introducing the loss.
+**Why ask both.** I used to say here that loss framing beats gain framing, and quoted an effect size from my own study. That number is withdrawn, and in the studies I collected each side won some. Ask both questions and use the one the buyer answers with detail.
 
 **The structural pattern.** Two questions, one each from the gain side (Need-payoff) and the loss side (Timeline-projection). The buyer should articulate both sides themselves by the end of the phase.
 
@@ -104,12 +104,12 @@ At the end of every discovery call, the AE delivers a 90-second back-brief.
 
 The back-brief does three things. (a) Re-anchors the buyer on the surfaced reality (the *recency* of the call is now the back-brief, not the most recent question). (b) Lets the buyer correct any misunderstanding while the call is still live (cheaper than discovering it on call 2). (c) Functions as a behavioral commitment device (Cialdini 1984 commitment-consistency) — the buyer has now publicly confirmed the surfaced reality, which makes later contradicting it socially costly.
 
-**Common failure mode.** Skipping the back-brief because the call is running long. The back-brief is the single highest-value 90 seconds of the call. If the call is running long, cut Phase 1 next time — never cut the back-brief.
+**Common failure mode.** Skipping the back-brief because the call is running long. The back-brief is the part of the call I would cut last. If the call is running long, cut Phase 1 next time — never cut the back-brief.
 
 ---
 
 ## What this framework is not
 
-This is not SPIN. It is not Sandler. It is not Voss. It uses moves from all three because the empirical case for any single framework's superiority is thin. SPIN's Implication and Need-payoff are empirical deserts ([Atlas finding](https://github.com/Moranetz/closing-evidence-atlas)). Sandler's pain-funnel has no peer-reviewed randomized tests. Voss's calibrated questions are practitioner-tested but academically under-studied.
+This is not SPIN. It is not Sandler. It is not Voss. It uses moves from all three because the empirical case for any single framework's superiority is thin. I found no direct test of SPIN's implication and need-payoff questions ([Atlas](https://github.com/Moranetz/closing-evidence-atlas)). I haven't found a randomized test of Sandler's pain funnel either. Voss's calibrated questions are practitioner-tested but academically under-studied.
 
 The framework is the operator's compromise: take the move that does the work at each phase, name the mechanism the move is doing the work *through*, and abandon any move whose mechanism does not survive scrutiny. The framework can be replaced wholesale if the [Atlas](https://github.com/Moranetz/closing-evidence-atlas) returns a surprising survivor-classification result.

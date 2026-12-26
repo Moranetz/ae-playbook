@@ -35,7 +35,7 @@ The matrix below decomposes each objection into the appraisal it expresses. The 
 
 **Diagnostic move.** Make the unsurfaced objection cheap to surface: *"In my experience, 'we need to think about it' usually means there's one specific thing — what's the part of this that hasn't landed for you yet?"*
 
-**Response pattern.** Wait. Do not fill the silence. The buyer will name the actual objection within 7-10 seconds if you do not rescue them. (See [`accusation-audit.md`](accusation-audit.md) for the silence mechanism.)
+**Response pattern.** Wait. Do not fill the silence. Given room, the buyer often names the actual objection themselves. (See [`accusation-audit.md`](accusation-audit.md) for the silence mechanism.)
 
 **Anti-pattern.** Replying with "what specifically are you thinking about?" That phrasing makes the buyer's deferral *the topic*, which entrenches it. Replace with the move above, which makes the unsurfaced objection the topic.
 
@@ -188,6 +188,6 @@ Three uses, in order of frequency:
 
 1. **Pre-call prep.** Before a discovery or commit call, scan the matrix for the objections most likely to surface given the stage of the deal. Have the response patterns loaded.
 2. **In-call response.** When an objection surfaces, name the mechanism in your head before responding. The mechanism-named response always outperforms the surface-objection response.
-3. **Post-call review.** When a deal stalls, audit which objection surfaced and which mechanism was actually driving it. AEs misdiagnose the mechanism on ~30% of stall events; the audit catches the misdiagnosis before it compounds across deals.
+3. **Post-call review.** When a deal stalls, audit which objection surfaced and which mechanism was actually driving it. The first diagnosis is often wrong; the audit catches it before it compounds across deals.
 
 The matrix is alive. When you see a recurring objection that's not on it, add the entry — the mechanism, the response, the anti-pattern. The matrix gets better when more operators stress-test it.

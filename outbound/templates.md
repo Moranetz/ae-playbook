@@ -1,6 +1,6 @@
 # Annotated outbound templates
 
-> 12 templates across 4 recipient archetypes. Every template carries a **mechanism note** — what appraisal the recipient runs in the first 0.8 seconds of reading — and a **failure mode** that tells you when to stop sending it.
+> 10 templates across 4 recipient archetypes. Every template carries a **mechanism note** — what appraisal the recipient runs in the first moments of reading — and a **failure mode** that tells you when to stop sending it.
 
 ---
 

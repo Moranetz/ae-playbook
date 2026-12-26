@@ -6,7 +6,7 @@
 
 ## Why multi-threading is non-optional
 
-Single-threaded deals at any seat size above $30k ACV close at less than half the rate of multi-threaded deals. The Gartner / CEB enterprise-buying research puts the average B2B decision committee at 6-10 named stakeholders for a mid-six-figure ACV. The single-stakeholder mental model — "I have a champion, they'll handle internal selling" — is wrong for any commercial deal of any size that lasts more than a 30-day cycle.
+A deal that depends on one contact stops when that contact leaves, gets busy or loses the argument inside. The Gartner / CEB enterprise-buying research puts the average B2B decision committee at 6-10 named stakeholders for a mid-six-figure ACV. The single-stakeholder mental model — "I have a champion, they'll handle internal selling" — is wrong for any commercial deal of any size that lasts more than a 30-day cycle.
 
 The harder version: each stakeholder on the decision committee runs their **own** appraisal cascade. Each appraisal cascade has its own threat trigger, its own credibility filter, its own effort budget. A single message frame cannot land cleanly across the committee. The AE's job in multi-threading is to develop a separate-but-coherent message for each role on the map.
 
