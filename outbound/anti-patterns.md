@@ -18,7 +18,7 @@
 
 **The move.** *Subject: Quick question.*
 
-**Why it fails.** Triggers the threat appraisal — every recipient has been ambushed by a "quick question" that turned out to be a 30-minute ask. The reader's prior on "quick question" emails is now strongly negative.
+**Why it fails.** Triggers the threat appraisal — every recipient has been ambushed by a "quick question" that turned out to be a 30-minute ask. So it reads as a trap.
 
 **What to do instead.** Name the actual thing in the subject. *"[Specific metric] question — saw [public signal]"* gives the reader enough to decide whether to open without feeling lured.
 
@@ -28,7 +28,7 @@
 
 **The move.** *"We help sales teams [outcome A], [outcome B], and [outcome C]."*
 
-**Why it fails.** The brain rejects multi-target value claims. Specificity is a credibility cue (Heath & Heath 2007); the multi-target opener signals *"we don't know which one applies to you, so we said all of them."*
+**Why it fails.** Three claims in one line are hard to believe and easy to forget. The opener says *"we don't know which one applies to you, so we said all of them."*
 
 **What to do instead.** One outcome, one mechanism, one customer comparable. The recipient is filtering on relevance — give them one specific frame, not three vague ones.
 
@@ -38,7 +38,7 @@
 
 **The move.** Day 0, Day 1, Day 3, Day 5, Day 8, Day 12 — six touches in two weeks with no new information.
 
-**Why it fails.** Reactance accelerates with repetition without new substance (Brehm 1966). Each repeat-touch with the same content is read as escalation. By touch 4, the recipient is actively annoyed; by touch 6, they have blocked the sender.
+**Why it fails.** Nothing has changed since the first one, so each new email only adds pressure. Some people will block you.
 
 **What to do instead.** Each follow-up carries new information — a new data point, a new peer comparison, a new public signal you just noticed. Three substantive follow-ups beats six repeat touches. The pattern is *information escalation*, not *insistence escalation*.
 
@@ -68,9 +68,9 @@
 
 **The move.** *"We have only 3 spots left for our Q2 onboarding cohort."*
 
-**Why it fails.** Sophisticated buyers detect manufactured scarcity instantly. The credibility appraisal collapses. Worse, the buyer now reads every future pitch from you through a manipulation lens.
+**Why it fails.** It's a lie, and one reply asking about it is enough to find out. After that they'll doubt the rest of what you've said.
 
-**What to do instead.** Real deadlines (a budget cycle, a contract renewal, a personnel transition) are persuasive. If you don't have one, don't fake one. The opportunity cost of an authentic deadline reframe is much higher than the conversion cost of dropping the urgency move.
+**What to do instead.** Real deadlines (a budget cycle, a contract renewal, a personnel transition) are persuasive. If you don't have one, don't fake one.
 
 ---
 

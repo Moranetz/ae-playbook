@@ -8,14 +8,13 @@
 
 Most AEs use MEDDPICC as a forecast-confidence checklist. It works better as a **diagnostic for what's missing.** Each letter you cannot fill in is a concrete next-step item — a stakeholder to map, a metric to surface, a process to clarify. The discipline is to *not skip the letters you don't know* and to instead treat each unknown letter as the most important next move.
 
-Eight letters, three categories:
+The eight letters fall into three groups:
 
-- **The buyer's structural reality** — M, E, D
-- **The deal's commercial substance** — P, I
-- **The deal's process and people** — C, C
-- **The seller's strategic positioning** — P (paper-process, the second P in some MEDDPICC variants)
+- **What the buyer needs** — Metrics, Identify pain
+- **How they'll decide** — Economic buyer, Decision criteria, Decision process, Paper process
+- **Who is for you and against you** — Champion, Competition
 
-The order below is the order they typically resolve in a real deal — not the alphabetic order.
+They're listed below in the order of the letters. In a real deal the pain usually comes first.
 
 ---
 
@@ -25,7 +24,7 @@ The order below is the order they typically resolve in a real deal — not the a
 
 **The mechanism.** Metrics is the qualification dimension that separates real deals from interested observers. A buyer who can articulate the specific number their organization is going to track post-deployment has done the internal work to justify the deal. A buyer who cannot articulate the number is either early in their evaluation (deal is real but not yet ready) or has not actually decided to buy (deal is in a holding pattern).
 
-The metric appraisal also tells you whether the deal is **owned** or **orphan.** Owned metrics have a named person whose performance review depends on them. Orphan metrics are abstract company-level numbers nobody is held accountable for. Orphan-metric deals close at a much lower rate.
+The metric appraisal also tells you whether the deal is **owned** or **orphan.** Owned metrics have a named person whose performance review depends on them. Orphan metrics are abstract company-level numbers nobody is held accountable for. My guess is that orphan-metric deals are harder to close, because nobody is waiting for the result.
 
 **Discovery question.** *"If we deploy this and it works the way we both think it should, what specific number changes, and what does it change to?"*
 
@@ -37,11 +36,11 @@ The metric appraisal also tells you whether the deal is **owned** or **orphan.**
 
 **The question.** Who has the budget authority to approve this specific decision, and has the AE talked to them directly?
 
-**The mechanism.** The economic buyer's approval is structurally required for any deal of meaningful size. The AE's job is to (a) identify them, (b) get to them, (c) understand their appraisal pattern, and (d) deliver the message frame that lands. See [`multi-threading.md`](multi-threading.md) for the full economic-buyer treatment.
+**The mechanism.** Someone has to approve the money. The AE's job is to (a) identify them, (b) get to them, (c) understand their appraisal pattern, and (d) deliver the message frame that lands. See [`multi-threading.md`](multi-threading.md) for the full economic-buyer treatment.
 
 **Discovery question.** *"Who else weighs in on a decision like this, and at what point in the process?"* Then, after the answer: *"What would make it useful for me to talk to them directly?"*
 
-**Common failure mode.** Trusting the champion to "handle" the economic buyer. The champion is essential for internal selling but is not a replacement for AE-to-economic-buyer direct contact. Deals that close without AE-to-economic-buyer contact are at high risk of late-stage stall when the economic buyer surfaces an objection the champion was unable to anticipate.
+**Common failure mode.** Trusting the champion to "handle" the economic buyer. The champion is essential for internal selling but is not a replacement for AE-to-economic-buyer direct contact. If you've never spoken to them, their objection can arrive on the last day through someone who can't answer it.
 
 ---
 
@@ -73,7 +72,7 @@ The metric appraisal also tells you whether the deal is **owned** or **orphan.**
 
 **The question.** What is the procurement / legal / security process the deal has to go through, and how long does it take?
 
-**The mechanism.** Paper process is the most-underestimated source of deal-slippage in B2B sales. A close date set without mapping it tends to slip, because procurement / security / legal cycles run their own clocks independent of the buyer's commercial intent.
+**The mechanism.** A close date set without mapping it tends to slip, because procurement / security / legal cycles run their own clocks independent of the buyer's commercial intent.
 
 **Discovery question.** *"Once you've decided to move forward, what does the actual procurement / legal / security path look like? How long does it typically take at [COMPANY]?"*
 
@@ -85,7 +84,7 @@ The metric appraisal also tells you whether the deal is **owned** or **orphan.**
 
 **The question.** What is the specific operational pain the buyer is solving, and is the pain large enough to motivate the buyer to overcome status-quo bias?
 
-**The mechanism.** Pain is the deal's energy source. Without identifiable, articulated, owned pain, the deal does not have the motivational force to overcome the buyer's inertia. MEDDIC's I is structurally upstream of the M — a deal can have metrics but if those metrics don't sit on top of real pain, the deal won't close.
+**The mechanism.** Pain is the deal's energy source. Without identifiable, articulated, owned pain, the deal does not have the motivational force to overcome the buyer's inertia. MEDDIC's I is structurally upstream of the M — a deal can have metrics but if those metrics don't sit on top of real pain, the deal is easy to put off.
 
 **Discovery question.** This is Phase 1 + Phase 2 of the [discovery framework](discovery/framework.md). Use the question library at [`discovery/calibrated-questions.md`](discovery/calibrated-questions.md).
 
@@ -101,7 +100,7 @@ The metric appraisal also tells you whether the deal is **owned** or **orphan.**
 
 **Discovery question.** *"Who at [COMPANY] would be the loudest voice for moving on this internally?"* The answer is usually a name. Follow up: *"What would make it easier for them to make that case?"*
 
-**Common failure mode.** Mistaking enthusiasm for championship. An enthusiastic buyer-side IC is not a champion if they don't have the internal credibility to move the decision. Test championship by asking the candidate *"would you be willing to make the case to [ECONOMIC BUYER]?"* A real champion says yes; a non-champion deflects.
+**Common failure mode.** Mistaking enthusiasm for championship. An enthusiastic buyer-side IC is not a champion if they don't have the internal credibility to move the decision. Test championship by asking the candidate *"would you be willing to make the case to [ECONOMIC BUYER]?"* If they deflect, you may have a fan instead of a champion.
 
 ---
 
@@ -111,7 +110,7 @@ The metric appraisal also tells you whether the deal is **owned** or **orphan.**
 
 **The mechanism.** Competitive context shapes the buyer's evaluation criteria, the price they expect, and the timeline they're willing to give. An AE who doesn't know what they're competing against is making blind moves on each of those three dimensions.
 
-**Discovery question.** *"Who else are you talking to as part of this evaluation?"* Followed by: *"What do you like about [COMPETITOR]'s approach?"* (The "what do you like" framing surfaces specific competitive strengths the AE needs to address; "what don't you like" surfaces nothing because the buyer is being polite to the competitor.)
+**Discovery question.** *"Who else are you talking to as part of this evaluation?"* Followed by: *"What do you like about [COMPETITOR]'s approach?"* (Asking what they like tells you what you're up against. Asking what they dislike invites a polite answer.)
 
 **Common failure mode.** Trusting the buyer's answer that there is no competition. There is always competition — at minimum, the do-nothing alternative. If the buyer says there's no competition, that often means the competition is do-nothing or status-quo, both of which are difficult competitive frames. Treat "no competition" as a flag, not a green light.
 
@@ -129,7 +128,7 @@ The framework is most useful in **deal reviews** — sitting with a sales manage
 
 ## What MEDDPICC misses
 
-MEDDPICC was built for enterprise B2B software in the early 2000s. It does not natively address:
+MEDDIC came out of enterprise software sales at PTC in the 1990s. It does not natively address:
 
 - **Time-to-value pressure.** When the buyer needs the solution working in 30 days, the standard MEDDPICC cycle is too slow. Mid-market deals need a shorter-cycle variant.
 - **Land-and-expand motion.** MEDDPICC qualifies a single initial deal. Expansion within an account follows a different mechanic that MEDDPICC doesn't capture cleanly.

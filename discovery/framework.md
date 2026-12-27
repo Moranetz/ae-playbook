@@ -8,7 +8,7 @@
 
 Discovery is where the deal is won or lost. I looked for studies of 39 named closing techniques ([Atlas, 2026](https://github.com/Moranetz/closing-evidence-atlas)). For eight of them, two searches have found no direct test yet. **The close executes; discovery decides.**
 
-A discovery call is not "information-gathering." Information-gathering is what marketing does. Discovery is **forced asymmetric understanding** — by the end of the call, the AE must know things about the buyer's environment that the buyer themselves had not articulated until your questions surfaced them.
+A discovery call is not "information-gathering." Information-gathering is what marketing does. A good one ends with the buyer having said something out loud that they hadn't put into words before.
 
 The four phases below are the structural backbone. Within each, specific question patterns from SPIN, Sandler, Voss, and Challenger fit cleanly. The framework is the skeleton; the question style is the muscle.
 
@@ -30,7 +30,7 @@ The four phases below are the structural backbone. Within each, specific questio
 
 **The structural pattern.** Three Situation questions, then a Sandler pain-finder. Three plus one. If you're still asking Situation questions after question four, you're stalling — move to Phase 2.
 
-**Common failure mode.** Spending the entire call here because every question is comfortable. The deal closes in Phase 3; if you don't get to Phase 3 today, you push the close by a week minimum.
+**Common failure mode.** Spending the entire call here because every question is comfortable. The later phases are where you learn whether there's a sale.
 
 ---
 
@@ -42,11 +42,11 @@ The four phases below are the structural backbone. Within each, specific questio
 
 **The questions that fit here.**
 
-- *Implication questions* (SPIN — the highest-leverage move in Rackham's framework). "When [Phase-1 problem] happens, what does that do downstream?"
+- *Implication questions* (SPIN). "When [Phase-1 problem] happens, what does that do downstream?"
 - *Pain-funnel questions* (Sandler). "What does that cost you?"
 - *Implication-by-counterexample* (Challenger commercial-insight). "When we've seen this same pattern at [comparable account], what was on the other side of it was [specific cost]."
 
-**Mechanism note.** The Implication question is doing two things at once. First, it surfaces the prospect's own latent estimate of the cost — they've often never articulated this number to themselves before, and the articulation is what creates the felt urgency. Second, it transfers the cost-articulation from you to them, which inoculates the cost claim against the buyer's later devaluation (which would happen if you stated the cost directly).
+**Mechanism note.** The Implication question is doing two things at once. First, it surfaces the prospect's own latent estimate of the cost — they've often never articulated this number to themselves before, and the articulation is what creates the felt urgency. Second, it transfers the cost-articulation from you to them, and people tend to argue less with a number they came up with themselves. That's the theory, anyway.
 
 Two searches for the [Atlas](https://github.com/Moranetz/closing-evidence-atlas) found no direct test of SPIN's implication or need-payoff questions. They are taught in every commercial sales-training program. The best evidence is Rackham's own observation of sales calls, which can't show the questions caused the sale. The searches covered titles and abstracts, so a test may exist that they missed.
 
@@ -66,7 +66,7 @@ Two searches for the [Atlas](https://github.com/Moranetz/closing-evidence-atlas)
 
 - *Need-payoff questions* (SPIN). "If [problem] were solved, what would that unlock?"
 - *Timeline-projection questions* (Sandler). "Where do you see this in 6 months if it stays the way it is now?"
-- *Loss-framing questions* (Cialdini-adjacent, Kahneman & Tversky 1979 prospect theory). "What's the version of this where it gets worse before it gets better?"
+- *Loss-framing questions* (asking about what gets worse). "What's the version of this where it gets worse before it gets better?"
 
 **Why ask both.** I used to say here that loss framing beats gain framing, and quoted an effect size from my own study. That number is withdrawn, and in the studies I collected each side won some. Ask both questions and use the one the buyer answers with detail.
 
@@ -102,7 +102,7 @@ At the end of every discovery call, the AE delivers a 90-second back-brief.
 
 > *"Let me reflect back what I heard. You're running [phase-1 reality]. The part that's not working is [phase-1 pain]. The cost is roughly [phase-2 articulated cost], and the trajectory if it stays the way it is now is [phase-3 articulated future]. The decision flows through [phase-4 mapped roles], and the most likely reason this wouldn't close is [phase-4 pre-mortem]. Did I miss anything?"*
 
-The back-brief does three things. (a) Re-anchors the buyer on the surfaced reality (the *recency* of the call is now the back-brief, not the most recent question). (b) Lets the buyer correct any misunderstanding while the call is still live (cheaper than discovering it on call 2). (c) Functions as a behavioral commitment device (Cialdini 1984 commitment-consistency) — the buyer has now publicly confirmed the surfaced reality, which makes later contradicting it socially costly.
+The back-brief does three things. (a) Re-anchors the buyer on the surfaced reality (the *recency* of the call is now the back-brief, not the most recent question). (b) Lets the buyer correct any misunderstanding while the call is still live (cheaper than discovering it on call 2). (c) Puts it on the record: the buyer has agreed to a version of events, which gives you both something to come back to.
 
 **Common failure mode.** Skipping the back-brief because the call is running long. The back-brief is the part of the call I would cut last. If the call is running long, cut Phase 1 next time — never cut the back-brief.
 
@@ -112,4 +112,4 @@ The back-brief does three things. (a) Re-anchors the buyer on the surfaced reali
 
 This is not SPIN. It is not Sandler. It is not Voss. It uses moves from all three because the empirical case for any single framework's superiority is thin. I found no direct test of SPIN's implication and need-payoff questions ([Atlas](https://github.com/Moranetz/closing-evidence-atlas)). I haven't found a randomized test of Sandler's pain funnel either. Voss's calibrated questions are practitioner-tested but academically under-studied.
 
-The framework is the operator's compromise: take the move that does the work at each phase, name the mechanism the move is doing the work *through*, and abandon any move whose mechanism does not survive scrutiny. The framework can be replaced wholesale if the [Atlas](https://github.com/Moranetz/closing-evidence-atlas) returns a surprising survivor-classification result.
+The framework is the operator's compromise: take the move that does the work at each phase, name the mechanism the move is doing the work *through*, and drop any move that keeps failing in your own calls.

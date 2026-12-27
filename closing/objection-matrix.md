@@ -1,6 +1,6 @@
 # Objection-handling matrix
 
-> The top 14 B2B objections. For each: the **mechanism** behind the objection (what appraisal it actually expresses), the **response pattern** that addresses the mechanism, and the **anti-pattern** that confirms the objection instead of resolving it.
+> The top 14 B2B objections. For each: the likely **reason** behind it, the **response pattern** that addresses the mechanism, and the **anti-pattern** that confirms the objection instead of resolving it.
 
 ---
 
@@ -8,7 +8,7 @@
 
 Most objection-handling training treats each objection as a recipe-card. "Buyer says X, you say Y." This works in isolation and fails in compounded objections — where the buyer raises a second objection after the first one is "handled" — because the recipe doesn't carry information about what the *first* objection was actually expressing.
 
-The matrix below decomposes each objection into the appraisal it expresses. The response then addresses the appraisal, not the surface objection. The buyer who says *"this is too expensive"* may actually be expressing a credibility appraisal, a threat appraisal, a value-uncertainty appraisal, or a budget-process appraisal. The same surface objection has four different correct responses depending on which appraisal is driving it. The matrix gives you the mechanism so you can pick the right one.
+The matrix below decomposes each objection into the appraisal it expresses. The response then addresses the appraisal, not the surface objection. The buyer who says *"this is too expensive"* may actually be expressing a credibility appraisal, a threat appraisal, a value-uncertainty appraisal, or a budget-process appraisal. The same surface objection has four different correct responses depending on which appraisal is driving it. The matrix gives you a guess at the reason so you can ask about it. The reasons are my judgment. They come from books and from thinking it through, and I haven't tested them on recorded calls.
 
 ---
 
@@ -25,7 +25,7 @@ The matrix below decomposes each objection into the appraisal it expresses. The 
 - For (b) anchor-mismatch: re-anchor to the correct category. *"You're comparing it to [LOWER-PRICED CATEGORY] — but the closer comparable is [APPROPRIATE CATEGORY], which lives in the [APPROPRIATE PRICE BAND]."*
 - For (c) budget-process: surface the process. *"What does the process for an unbudgeted [SIZE] line item look like at [COMPANY]?"*
 
-**Anti-pattern.** Dropping the price without diagnosing which mechanism is driving the objection. Price drops in response to value-uncertainty *confirm* the value uncertainty (Cialdini reciprocity rule, inverted: if the seller drops price under no pressure, the buyer infers the original price was inflated). Diagnose first.
+**Anti-pattern.** Dropping the price without diagnosing which mechanism is driving the objection. Price drops in response to value-uncertainty can confirm it: if you cut the price before anyone pushes, the first price starts to look inflated. Diagnose first.
 
 ---
 
@@ -35,7 +35,7 @@ The matrix below decomposes each objection into the appraisal it expresses. The 
 
 **Diagnostic move.** Make the unsurfaced objection cheap to surface: *"In my experience, 'we need to think about it' usually means there's one specific thing — what's the part of this that hasn't landed for you yet?"*
 
-**Response pattern.** Wait. Do not fill the silence. Given room, the buyer often names the actual objection themselves. (See [`accusation-audit.md`](accusation-audit.md) for the silence mechanism.)
+**Response pattern.** Wait. Do not fill the silence. Given room, the buyer may name the real objection themselves. ([`accusation-audit.md`](accusation-audit.md) covers leaving room too.)
 
 **Anti-pattern.** Replying with "what specifically are you thinking about?" That phrasing makes the buyer's deferral *the topic*, which entrenches it. Replace with the move above, which makes the unsurfaced objection the topic.
 
@@ -59,7 +59,7 @@ The matrix below decomposes each objection into the appraisal it expresses. The 
 
 **Mechanism.** Status-quo bias (Samuelson & Zeckhauser 1988) plus switching-cost appraisal. The buyer is not defending the incumbent solution's quality; they are weighing the cost of switching against the marginal value.
 
-**Diagnostic move.** *"What's the part of [INCUMBENT] that you'd want to fix if you could?"* Cannot be answered honestly without naming a gap. The honest answer is your wedge.
+**Diagnostic move.** *"What's the part of [INCUMBENT] that you'd want to fix if you could?"* Most people can name something. If they can't, they may be happy with what they have.
 
 **Response pattern.** Address the switching-cost calculus directly. *"I get it — switching is expensive. The way [PEER] did it was [SHORT PATH]. The reason it was worth it for them was [SPECIFIC RESIDUAL VALUE AFTER SWITCH COST]."* The frame is not "we're better than the incumbent;" the frame is "the switch is cheaper than you think and the residual value justifies it."
 
@@ -73,8 +73,8 @@ The matrix below decomposes each objection into the appraisal it expresses. The 
 
 **Response pattern.** Three moves in sequence.
 1. **Agree to the comparison.** *"Good — you should compare. The thing I'd want to make sure you're comparing apples-to-apples on is [SPECIFIC DIFFERENTIATOR]."* The frame puts you on the buyer's side of the procurement process.
-2. **Pre-empt the comparison shape.** *"Most teams running this comparison end up evaluating on [DIMENSION A], [DIMENSION B], and [DIMENSION C]. The dimension we hold up best on is [WHERE YOU WIN]; the dimension that's a wash is [WHERE IT'S EVEN]; the dimension where [COMPETITOR] does better is [WHERE YOU LOSE]."* The honest naming of where the competitor wins is the credibility move — buyers heavily discount AEs who claim to win on every dimension.
-3. **Define the timeline.** *"What does the comparison process look like — what's the timeline?"* Locks the buyer into a finite evaluation window.
+2. **Pre-empt the comparison shape.** *"Most teams running this comparison end up evaluating on [DIMENSION A], [DIMENSION B], and [DIMENSION C]. The dimension we hold up best on is [WHERE YOU WIN]; the dimension that's a wash is [WHERE IT'S EVEN]; the dimension where [COMPETITOR] does better is [WHERE YOU LOSE]."* The honest naming of where the competitor wins is what makes the rest believable. Nobody wins on everything.
+3. **Define the timeline.** *"What does the comparison process look like — what's the timeline?"* Gets you a date.
 
 **Anti-pattern.** Disparaging the competitor or claiming feature parity that doesn't exist. Both fail the credibility appraisal and accelerate the loss.
 
@@ -88,7 +88,7 @@ The matrix below decomposes each objection into the appraisal it expresses. The 
 
 **Response pattern.** For confirmed disengagement: ask for the date you should re-engage. *"Got it. When would be useful for me to check back in — 30 days, 60 days, longer?"* The frame respects the disengagement while keeping the door cracked.
 
-**Anti-pattern.** Sending the deck immediately as requested without diagnosing. The deck will not be read; you have now invested time at the moment of disengagement and reinforced the buyer's frame that the deal is in their hands.
+**Anti-pattern.** Sending the deck immediately as requested without diagnosing. It may never be opened, and you still won't know what they wanted from it.
 
 ---
 
@@ -99,7 +99,7 @@ The matrix below decomposes each objection into the appraisal it expresses. The 
 **Diagnostic move.** *"Who would have authority — would they be the right person for me to talk to directly?"* Accurate-low-authority gives you the name of the right stakeholder. Evasive gives you a vague non-answer.
 
 **Response patterns.**
-- Accurate: get the introduction. *"Would you be open to introducing me?"* The cost of asking for an introduction is much lower than the cost of cold-approaching the actual buyer.
+- Accurate: get the introduction. *"Would you be open to introducing me?"* It costs little to ask.
 - Evasive: treat as a polite-no and move on. The contact has chosen not to be the path; respect that.
 
 **Anti-pattern.** Routing around the contact who claims no authority. If they were the right stakeholder and you routed around them, you've lost the relationship. If they weren't, you didn't need their cooperation. In both cases, the better move is to ask for the introduction.
@@ -134,15 +134,15 @@ The matrix below decomposes each objection into the appraisal it expresses. The 
 
 **Response pattern.** Direct, specific, no marketing language. *"We support [LIST OF SYSTEMS] natively, [LIST] via [INTEGRATION PARTNER], and [LIST] requires custom work. For your stack — you mentioned [SYSTEM A] and [SYSTEM B] — you're in the native column for both. Want me to send the integration spec for [SYSTEM A]?"* The honesty about the custom-work tier is what passes the technical buyer's credibility filter.
 
-**Anti-pattern.** Saying "we integrate with everything" or "we have an open API." Both phrases trigger the technical buyer's bullshit detector and convert their veto-check into a veto.
+**Anti-pattern.** Saying "we integrate with everything" or "we have an open API." Both phrases tell the technical buyer nothing, and they'll assume the answer is no.
 
 ---
 
 ### 11. "We had a bad experience with [SIMILAR VENDOR] last time."
 
-**Mechanism.** Trauma-priming. The buyer is communicating that the residual cost of the bad experience is shaping their current evaluation. They are also implicitly testing whether you'll acknowledge the trauma or dismiss it.
+**Mechanism.** They got burned, and they're checking whether you'll take that seriously or wave it away.
 
-**Response pattern.** Acknowledge specifically and then differentiate concretely. *"That makes sense — the failure mode at [SIMILAR VENDOR] tends to be [SPECIFIC FAILURE MODE]. The structural reason we don't have that failure mode is [SPECIFIC DIFFERENCE]. The way we'd prove it in your environment is [SPECIFIC PROOF POINT]."* The structure-and-proof frame moves the conversation from emotional ("vendors hurt me") to architectural ("here is the structural difference"), which is the move out of trauma-priming back into evaluation mode.
+**Response pattern.** Acknowledge specifically and then differentiate concretely. *"That makes sense — the failure mode at [SIMILAR VENDOR] tends to be [SPECIFIC FAILURE MODE]. The structural reason we don't have that failure mode is [SPECIFIC DIFFERENCE]. The way we'd prove it in your environment is [SPECIFIC PROOF POINT]."* It gives them something to check instead of asking them to trust you.
 
 **Anti-pattern.** Dismissing the bad experience or implying the buyer should be over it. Both confirm that you are not different from the prior vendor.
 
@@ -154,7 +154,7 @@ The matrix below decomposes each objection into the appraisal it expresses. The 
 
 **Response pattern.** Cost-of-inaction frame from Phase 3 of discovery, applied with a specific number. *"The cost of waiting a quarter is roughly [SPECIFIC CALCULATION FROM PHASE-3 DISCOVERY]. The cost of moving now is [DEAL PRICE]. The net move is [SPECIFIC OUTCOME]."* The specificity of the number is the work; "you'll miss out" with no quantification reads as manufactured urgency.
 
-**Anti-pattern.** Fake deadlines ("we only have 3 spots left in Q2 onboarding"). See [`../outbound/anti-patterns.md`](../outbound/anti-patterns.md) item 7. Sophisticated buyers detect manufactured scarcity instantly.
+**Anti-pattern.** Fake deadlines ("we only have 3 spots left in Q2 onboarding"). See [`../outbound/anti-patterns.md`](../outbound/anti-patterns.md) item 7. If they catch it, they'll wonder what else you made up.
 
 ---
 
@@ -162,13 +162,13 @@ The matrix below decomposes each objection into the appraisal it expresses. The 
 
 **Mechanism.** Two cases. (a) Genuine evaluation rigor — the buyer wants to confirm value before commit. (b) Commitment-deflection — the buyer is asking for free-pilot in lieu of a paid commitment because they're not sure they'll actually deploy.
 
-**Diagnostic move.** *"Yes, we can — what would have to be true at the end of the pilot for the deal to convert?"* Forces the buyer to specify the conversion criterion before the pilot starts. If they cannot specify, the pilot is commitment-deflection (case b) and will not convert.
+**Diagnostic move.** *"Yes, we can — what would have to be true at the end of the pilot for the deal to convert?"* Forces the buyer to specify the conversion criterion before the pilot starts. If they can't say, it's probably case (b).
 
 **Response patterns.**
 - For (a) genuine evaluation: scope the pilot with the buyer's stated conversion criterion as the explicit success condition. Time-bound it. *"60-day pilot, conversion criterion is [SPECIFIC METRIC HIT], decision review on [DATE]."*
 - For (b) commitment-deflection: do not run the pilot. Re-engage as soon as the buyer can specify the conversion criterion. *"Let's revisit when you've got a sharper read on what success would look like."*
 
-**Anti-pattern.** Running pilots without committed conversion criteria. Pilots without criteria do not convert. Operator-evidence consensus is high on this; the academic literature is thin.
+**Anti-pattern.** Running pilots without committed conversion criteria. Without one, nobody can say whether the pilot worked. That's a view many salespeople share, and I haven't found a study of it.
 
 ---
 
@@ -176,9 +176,9 @@ The matrix below decomposes each objection into the appraisal it expresses. The 
 
 **Mechanism.** Social-proof verification. The buyer is in late-stage commit and wants to validate the AE's claims against an independent source.
 
-**Response pattern.** Three references, all peer-companies. Make the introduction; do not just send contact info. Brief the references on the buyer's specific use case so they can be useful in the conversation. *"I'll set up an intro with [REFERENCE A] — same stage, same use case as you. Their wire-up was [SHORT DESCRIPTION], and they're 11 months in. The thing they'd flag for you is [SPECIFIC THING] — that's why they're a useful reference."*
+**Response pattern.** Three references, all peer-companies. Make the introduction; do not just send contact info. Brief the references on the buyer's specific use case so they can be useful in the conversation. *"I'll set up an intro with [REFERENCE A] — same stage, same use case as you. Their wire-up was [SHORT DESCRIPTION], and they've been running it for [REAL LENGTH OF TIME]. The thing they'd flag for you is [SPECIFIC THING] — that's why they're a useful reference."*
 
-**Anti-pattern.** Sending a list of logo-customers with no introduction. The buyer will not cold-contact your customers, and even if they do, the customer will not have context on the deal. The introduction is the work.
+**Anti-pattern.** Sending a list of logo-customers with no introduction. Few buyers will write to strangers, and a customer who gets the email won't know what it's about.
 
 ---
 
@@ -187,7 +187,7 @@ The matrix below decomposes each objection into the appraisal it expresses. The 
 Three uses, in order of frequency:
 
 1. **Pre-call prep.** Before a discovery or commit call, scan the matrix for the objections most likely to surface given the stage of the deal. Have the response patterns loaded.
-2. **In-call response.** When an objection surfaces, name the mechanism in your head before responding. The mechanism-named response always outperforms the surface-objection response.
-3. **Post-call review.** When a deal stalls, audit which objection surfaced and which mechanism was actually driving it. The first diagnosis is often wrong; the audit catches it before it compounds across deals.
+2. **In-call response.** When an objection surfaces, name the mechanism in your head before responding. It slows you down enough to ask before you answer.
+3. **Post-call review.** When a deal stalls, audit which objection surfaced and which mechanism was actually driving it. The first guess is often wrong.
 
-The matrix is alive. When you see a recurring objection that's not on it, add the entry — the mechanism, the response, the anti-pattern. The matrix gets better when more operators stress-test it.
+The matrix is alive. When you see a recurring objection that's not on it, add the entry — the mechanism, the response, the anti-pattern. Write down which answers failed, too.

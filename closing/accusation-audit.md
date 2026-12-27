@@ -30,7 +30,7 @@ It may help even when the AE's read of the buyer is partly wrong, because naming
 
 Reactance (Brehm 1966) is the response humans have to perceived attempts at persuasion: the harder the persuasion attempt, the more the target resists, often regardless of the merits.
 
-A standard stalled-deal recovery call walks straight into reactance — the AE is now visibly trying to "save the deal," which triggers the buyer's reactance against being persuaded. The accusation audit defuses this by *naming the persuasion attempt itself.* "You probably think we've been chasing this too aggressively" surfaces the chase, which paradoxically reduces the reactance against the chase. The reader's brain notes that the AE has called out the AE's own pursuit and infers that the AE is not running a pure-persuasion play.
+A standard stalled-deal recovery call walks straight into reactance — the AE is now visibly trying to "save the deal," which triggers the buyer's reactance against being persuaded. The accusation audit defuses this by *naming the persuasion attempt itself.* "You probably think we've been chasing this too aggressively" says it before they do. The hope is that admitting the chase makes it feel less like one.
 
 This is the **paradoxical-intervention** mechanism (Frankl 1955, Watzlawick 1974). It comes from therapy, where naming a pattern out loud can loosen it. Whether that carries over to a sales call is an open question.
 
@@ -74,7 +74,7 @@ The audit fails — sometimes catastrophically — in three conditions:
 
 2. **Generic accusations.** *"You might be thinking I'm just trying to make my number"* is too generic and reads as scripted. The audited concerns must be **specific to this account, this deal, this AE-buyer dynamic.** Generic audit triggers worse-than-no-audit because it confirms the buyer's prior that the AE is running a playbook.
 
-3. **Audit-then-defend.** The cardinal sin. The AE audits a concern and then immediately argues against it. *"You might think we've been chasing too aggressively — but we haven't been, because [LIST OF REASONS]."* This is not an audit; it is a pre-emptive defense, and it triggers the buyer's reactance harder than no audit at all. **The audit only works if the AE genuinely lets the audited concerns sit unargued for the next 10 seconds.** If you cannot tolerate the silence, do not deploy the move.
+3. **Audit-then-defend.** The cardinal sin. The AE audits a concern and then immediately argues against it. *"You might think we've been chasing too aggressively — but we haven't been, because [LIST OF REASONS]."* This is not an audit; it is a pre-emptive defense, and it can leave you worse off than saying nothing. **The audit only works if the AE genuinely lets the audited concerns sit unargued for the next 10 seconds.** If you cannot tolerate the silence, do not deploy the move.
 
 ---
 
@@ -92,7 +92,7 @@ For a stalled-deal recovery call:
 >
 > *Which of those — if any — is actually live for you? And what's the one I missed?"*
 
-Three audited concerns. Each one specific. The closing question asks the buyer to identify which audited concerns are real *and* to surface anything the AE missed. The buyer almost always names something. That something is the real blocker.
+Three audited concerns. Each one specific. The closing question asks the buyer to identify which audited concerns are real *and* to surface anything the AE missed. If they name something, start there.
 
 ---
 

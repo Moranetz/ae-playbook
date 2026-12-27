@@ -1,21 +1,23 @@
 # Annotated outbound templates
 
-> 10 templates across 4 recipient archetypes. Every template carries a **mechanism note** — what appraisal the recipient runs in the first moments of reading — and a **failure mode** that tells you when to stop sending it.
+> 10 templates across 4 recipient archetypes. Every template carries a **mechanism note** — what the reader is probably asking while they read it — and a **failure mode** that tells you when to stop sending it.
 
 ---
 
 ## The frame
 
-Cold outbound is an appraisal-cascade test. A reader runs four sequential appraisals in the first second of opening the message:
+**Only send a line if it's true.** Several of these name a mutual contact, a customer or a number of calls. If you don't have one, leave the line out or pick another template.
+
+I think of a cold email as having to answer four questions, roughly in this order:
 
 1. **Relevance.** Does this concern me, specifically?
 2. **Threat-or-opportunity.** Is the sender taking from me, or offering something?
 3. **Credibility.** Is the sender someone whose attention is worth returning?
 4. **Effort.** What does responding cost me?
 
-A template that survives all four appraisals gets a reply. A template that fails any one of them gets archived. The job of an annotated template is to make each appraisal visible — so the operator can diagnose *which* appraisal failed when a sequence underperforms.
+Passing all four doesn't guarantee a reply. The notes are there so that when a template does badly, you have a guess about which question it failed. They're my reasoning, and I have no reply rates for any of these templates.
 
-The two universal failures: **breaking the relevance test by leading with the seller's framing** (the prospect should feel the message is about them in the first six words), and **breaking the credibility test by signaling automation** (boilerplate openers, generic "I saw your post" hooks).
+Two ways to fail straight away: **breaking the relevance test by leading with the seller's framing** (the prospect should feel the message is about them in the first six words), and **breaking the credibility test by signaling automation** (boilerplate openers, generic "I saw your post" hooks).
 
 ---
 
@@ -65,7 +67,7 @@ no follow-up.
 [SIGNATURE]
 ```
 
-**Mechanism note.** Borrows credibility from the named third party (Cialdini liking + authority transfer). The "if not, no follow-up" line bypasses the threat appraisal by explicitly removing the cost of declining — which paradoxically increases reply rate (Brehm 1966 reactance reduction).
+**Mechanism note.** Borrows credibility from someone they know. The "if not, no follow-up" line makes it easy to say no, which may make people more willing to answer. Only write it if you'll keep to it.
 
 **Failure mode.** Only works with a real mutual contact who has actually mentioned the recipient. Fabricating this destroys the credibility appraisal *and* the relationship with the mutual contact. Do not stretch.
 
@@ -78,7 +80,7 @@ Subject: Pattern I'm seeing across [COMPANY ARCHETYPE]
 
 [FOUNDER NAME] —
 
-I've been on calls with 14 [ARCHETYPE] founders this quarter. The pattern
+I've been on calls with [REAL NUMBER] [ARCHETYPE] founders this quarter. The pattern
 that keeps coming up: [SPECIFIC RECURRING PROBLEM]. About half of them are
 solving it with [APPROACH A]; the other half don't know they have it yet.
 
@@ -91,9 +93,9 @@ the more useful conversation.
 [SIGNATURE]
 ```
 
-**Mechanism note.** Trades on the operator's epistemic credibility (you've talked to 14 founders, you've seen a pattern, you're being honest about the bimodal distribution). The "compare notes" framing inverts the threat-or-opportunity appraisal — recipient hears information exchange, not a pitch. The "if you've already solved it, I'd want to hear how" line is a Voss accusation-audit-adjacent move (Voss 2016): it pre-empts the recipient's likely "we already have something" objection by treating that outcome as still useful to the sender, which lowers the cost of replying with that answer.
+**Mechanism note.** Trades on the operator's epistemic credibility (you've talked to enough founders to see a pattern, and you say how it splits). The "compare notes" framing inverts the threat-or-opportunity appraisal — recipient hears information exchange, not a pitch. The "if you've already solved it, I'd want to hear how" line is a Voss accusation-audit-adjacent move (Voss 2016): it pre-empts the recipient's likely "we already have something" objection by treating that outcome as still useful to the sender, which lowers the cost of replying with that answer.
 
-**Failure mode.** Requires that you have actually talked to ~14 relevant founders. If you haven't, the line is a lie and the credibility appraisal fails on the first reply where they probe you. Build the receipts before sending.
+**Failure mode.** Requires that you have actually talked to that many relevant founders. If you haven't, the line is a lie and the credibility appraisal fails on the first reply where they probe you. Build the receipts before sending.
 
 ---
 
@@ -120,7 +122,7 @@ be worth it. We've shipped this exact pattern at [COMPARABLE COMPANY] —
 [SIGNATURE]
 ```
 
-**Mechanism note.** CROs run a sharper credibility filter than founders. The structural-pattern opening signals that the sender has frame-decomposed their world before pressing send. The two leverage points telegraph "I am pre-prepared for a substantive call." The 25-minute ask (not 15, not 30) signals expectation calibration — CROs notice when meeting-length guesses are professionally tuned.
+**Mechanism note.** CROs run a sharper credibility filter than founders. The structural-pattern opening signals that the sender has frame-decomposed their world before pressing send. The two leverage points telegraph "I am pre-prepared for a substantive call." Ask for the time you need.
 
 **Failure mode.** Fails immediately if the "structural pattern" line is generic. CROs see this pattern weekly and will fail your credibility appraisal if the pattern doesn't survive 30 seconds of their own probing. Only send when the pattern is specific to *this* company's stage and motion.
 
@@ -149,7 +151,7 @@ Want me to send the wire-up note, or skip?
 [SIGNATURE]
 ```
 
-**Mechanism note.** Inverts the standard threat appraisal: instead of selling on what the recipient is missing, you're pointing out something a *competitor* has, which the recipient already cares about (loss-aversion against the competitor; Kahneman & Tversky 1979). The "you delete if not useful" hedge reduces effort cost and removes the reactance trigger. The closing binary ("send the wire-up note, or skip?") is a low-cost commitment device (Cialdini 1984 commitment-consistency).
+**Mechanism note.** Inverts the standard threat appraisal: instead of selling on what the recipient is missing, you're pointing out something a *competitor* has, which the recipient probably already watches. The "you delete if not useful" hedge reduces effort cost and removes the reactance trigger. The closing binary ("send the wire-up note, or skip?") can be answered in one word.
 
 **Failure mode.** Two ways. (a) You misread the competitor's motion and the CRO knows it. (b) You frame the competitor too aggressively and the CRO bristles. Both kill the credibility appraisal. Tune the competitor framing as observational, not adversarial.
 
@@ -174,7 +176,7 @@ If the cut surfaces something live at [COMPANY], we can talk then.
 [SIGNATURE]
 ```
 
-**Mechanism note.** Reciprocity primer (Cialdini 1984). The "no strings" line is critical — without it, the gift triggers the recipient's reactance, not their reciprocity (Brehm 1966). The reciprocity move is *only* effective when the reciprocity expectation is suppressed at the point of the gift. This is one of the most-misused moves in B2B outbound.
+**Mechanism note.** You're giving them something useful first. The "no strings" line matters because a gift with a meeting attached reads as a trick. Mean it: if they take the numbers and never write back, leave them alone.
 
 **Failure mode.** Requires the benchmark to be real and actually relevant. Generic "industry benchmarks" PDFs trigger the same archive reflex as a marketing email. The benchmark must be specific enough that the recipient cannot get it anywhere else.
 
@@ -215,7 +217,7 @@ Subject: Not pitching — one thing about [SYSTEM] I'd want to know
 
 [REVOPS LEAD NAME] —
 
-You're getting pitched daily. I am too. So I'll keep this 3 sentences.
+You're getting pitched daily. I am too. So I'll keep this short.
 
 We built [SPECIFIC PRODUCT] for the [SPECIFIC USE CASE] inside [SYSTEM].
 The one thing I'd want to know if I were running RevOps at [COMPANY]:
@@ -226,7 +228,7 @@ If the answer is "yes that's broken," let's talk. If not, no follow-up.
 [SIGNATURE]
 ```
 
-**Mechanism note.** Names and inverts the recipient's mental state ("you're getting pitched daily; I am too"). This is a labeling move (Voss 2016) and a reactance-defuser (Brehm 1966) in one. The strict 3-sentence constraint signals respect for the recipient's effort budget.
+**Mechanism note.** Names and inverts the recipient's mental state ("you're getting pitched daily; I am too"). Keep it to the length you promise.
 
 **Failure mode.** The technical question must be sharp. If it's generic ("are you happy with your CRM hygiene?"), the credibility appraisal collapses immediately. Spend 20 minutes on the question per account.
 
@@ -250,7 +252,7 @@ Want the note, or skip?
 [SIGNATURE]
 ```
 
-**Mechanism note.** Social proof scoped to **peer companies, not customer logos** (Cialdini 1984 — generic social proof underperforms specific-peer social proof). The "stack is close enough" line is the social-proof matchmaker — it claims the relevant similarity and lets the recipient verify the claim in their own head.
+**Mechanism note.** Social proof scoped to **peer companies, not customer logos** (a company like theirs says more than a famous name). The "stack is close enough" line is the social-proof matchmaker — it claims the relevant similarity and lets the recipient verify the claim in their own head.
 
 **Failure mode.** Requires the peer company's name to be one the recipient actually recognizes as a peer. Wrong-archetype peer signal triggers the reverse: the recipient now reads you as not understanding their segment.
 
@@ -258,15 +260,12 @@ Want the note, or skip?
 
 ## Archetype 4 — Cold to IC (the user, not the buyer)
 
-### I1. The day-of-the-week opener
+### I1. The one-question opener
 
 ```
-Subject: Tuesday-afternoon question on [WORKFLOW]
+Subject: How do you handle [SPECIFIC RECURRING TASK]?
 
 [IC NAME] —
-
-Most people I send this to read it on a Tuesday afternoon, so I'll keep it
-to the actual question.
 
 How are you handling [SPECIFIC RECURRING TASK] right now? We've watched
 [PEERS] solve it three different ways, and the ROI gap between the three

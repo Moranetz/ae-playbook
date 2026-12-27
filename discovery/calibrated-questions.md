@@ -6,15 +6,15 @@
 
 ## The frame
 
-Voss's calibrated questions (Voss 2016) are "what" or "how" questions designed to feel cooperative while extracting specific information. They work because:
+Voss's calibrated questions (Voss 2016) are "what" or "how" questions designed to feel cooperative while extracting specific information. The case for them:
 
 1. They cannot be answered with "yes" or "no" — they force articulation.
 2. They put the cognitive load on the responder, not the asker.
 3. They sound deferential ("how am I supposed to do that?"), which lowers the responder's threat appraisal even when the question is structurally probing.
 
-The empirical evidence for calibrated questions in sales contexts is thin (Voss's work is largely hostage-negotiation case-study, not commercial-sales RCT). The mechanism evidence is stronger — calibrated open-ended questions outperform closed-ended questions on substantive-reply rate across multiple adjacent literatures (motivational interviewing, counseling, qualitative-interviewing).
+The empirical evidence for calibrated questions in sales contexts is thin (Voss's work is largely hostage-negotiation case-study, not commercial-sales RCT). Counsellors and interviewers use open questions for the same reason: people say more when they can't answer yes or no. I haven't found a study of it in sales calls.
 
-Read this library with the same epistemic discount you apply to any practitioner-canon framework: the moves work in operator practice; the academic literature has not yet caught up.
+So treat this as a list to try, and cross out the ones that get you nothing.
 
 ---
 
@@ -34,7 +34,7 @@ Read this library with the same epistemic discount you apply to any practitioner
 
 | # | Question | Mechanism note |
 | ---: | --- | --- |
-| 6 | *"How much of [team]'s time does that take in a typical week?"* | Quantifies cost in time-units; buyer cannot evade without specifying a number |
+| 6 | *"How much of [team]'s time does that take in a typical week?"* | Puts the cost in hours. A buyer who can't guess may not feel it much |
 | 7 | *"What does that cost you when it happens?"* | The classic Sandler pain-funnel question, calibrated-question-shaped |
 | 8 | *"When [problem] happens, what does it block downstream?"* | The SPIN Implication question. High-leverage in deals with multi-team workflows |
 | 9 | *"How does that show up at the [executive level]?"* | Surfaces whether the pain is operational-only or also visible to the economic buyer. Critical for multi-threading |
@@ -48,7 +48,7 @@ Read this library with the same epistemic discount you apply to any practitioner
 | ---: | --- | --- |
 | 11 | *"If [problem] stays the way it is, where do you see it in 6 months?"* | Loss-framing scoped to a specific time horizon. Buyer projects forward; sales does not project for them |
 | 12 | *"What would solving this unlock for [team / company]?"* | SPIN Need-payoff. Gain-framing version of #11; pair them |
-| 13 | *"What's the version of this where it gets worse before it gets better?"* | Loss-framing of trajectory. Empirically the harder-to-answer question; the answer telegraphs how much the buyer has actually considered the cost |
+| 13 | *"What's the version of this where it gets worse before it gets better?"* | Asks about the bad path. It's hard to answer, and a vague answer may mean they haven't thought about it |
 | 14 | *"How does this rank against the other [number] things on your roadmap?"* | Surfaces priority. If the answer is "top 5," they're a buyer; "top 20," they're an interested observer |
 | 15 | *"What happens to the team if this doesn't get solved this [quarter / year]?"* | Personal-stake question. Lower in the priority order because it can read as manipulative if asked too early |
 
@@ -61,9 +61,9 @@ Read this library with the same epistemic discount you apply to any practitioner
 | 16 | *"How does a decision like this typically move through [company]?"* | Calibrated process question. Cannot be answered without describing the actual decision path |
 | 17 | *"Who else has been thinking about [problem]?"* | Surfaces the multi-threading map. "Thinking about" is softer than "deciding on," which gets you broader naming |
 | 18 | *"What would make this a 'no' for [other stakeholder]?"* | Pre-mortem from a specific stakeholder's perspective. Forces the buyer to articulate the blockers they already know but haven't surfaced |
-| 19 | *"If we were sitting here in 90 days and this hadn't moved, what's the most likely reason?"* | The full pre-mortem (Klein 2007). Highest content-density question in this entire library |
+| 19 | *"If we were sitting here in 90 days and this hadn't moved, what's the most likely reason?"* | The full pre-mortem, borrowed from Klein (2007). The one I'd keep if I could only keep one |
 | 20 | *"What does the actual procurement path look like at [company]?"* | Surfaces the cycle-time pressures. Procurement usually takes longer than the seller expects; this question finds out how long |
-| 21 | *"What's worked the last time [company] bought something like this?"* | Past-pattern question. Their last vendor-buy pattern is the strongest predictor of this vendor-buy pattern |
+| 21 | *"What's worked the last time [company] bought something like this?"* | Past-pattern question. How they bought last time is a decent guess at how they'll buy this time |
 | 22 | *"What's the smallest version of [solution] that would prove this is worth doing?"* | Surfaces the actual evaluation criterion. Often dramatically smaller than the buyer's stated full-scope ask, which speeds the close |
 
 ---
