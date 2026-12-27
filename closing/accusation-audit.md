@@ -1,6 +1,6 @@
 # Accusation audit — deep dive
 
-> Voss's accusation-audit technique, where it works, where it backfires, and the loss-aversion plus paradoxical-intervention literature behind it.
+> Voss's accusation-audit technique, where it might work, where it backfires, and what it borrows from.
 
 ---
 
@@ -32,7 +32,7 @@ Reactance (Brehm 1966) is the response humans have to perceived attempts at pers
 
 A standard stalled-deal recovery call walks straight into reactance — the AE is now visibly trying to "save the deal," which triggers the buyer's reactance against being persuaded. The accusation audit defuses this by *naming the persuasion attempt itself.* "You probably think we've been chasing this too aggressively" surfaces the chase, which paradoxically reduces the reactance against the chase. The reader's brain notes that the AE has called out the AE's own pursuit and infers that the AE is not running a pure-persuasion play.
 
-This is the **paradoxical-intervention** mechanism (Frankl 1955, Watzlawick 1974). The pattern shows up in clinical, family-systems, and now sales contexts: surfacing the move you're making in front of the target neutralizes the target's defenses against the move.
+This is the **paradoxical-intervention** mechanism (Frankl 1955, Watzlawick 1974). It comes from therapy, where naming a pattern out loud can loosen it. Whether that carries over to a sales call is an open question.
 
 ---
 
@@ -100,7 +100,7 @@ Three audited concerns. Each one specific. The closing question asks the buyer t
 
 If the audit surfaces a concern you can address, address it. If it surfaces a concern you cannot address, **say so honestly.** *"You're right — we can't [SPECIFIC THING] in this version. The roadmap for that is [HONEST TIMELINE]. The way other customers in your shape worked around it for the first 6 months was [WORKAROUND]."*
 
-Honesty about limitations is the credibility move that pays for itself across the entire relationship. The idea is that a buyer who hears you admit one weakness will give more weight to the rest of what you say. I haven't got numbers for that in sales.
+The idea is that a buyer who hears you admit one weakness will give more weight to the rest of what you say. I haven't got numbers for that in sales.
 
 ---
 
