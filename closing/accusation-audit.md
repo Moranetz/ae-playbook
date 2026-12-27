@@ -18,11 +18,11 @@ The move sounds vulnerable. I found no experiment testing it in a stalled sale. 
 
 ## Mechanism #1 — Affect labeling
 
-Lieberman et al. (2007), Hariri et al. (2000), and a substantial downstream imaging-and-clinical literature show that **explicitly naming a negative emotional state reduces its physiological intensity.** When the buyer is told the AE knows they might be feeling [skeptical / annoyed / pressured / over-pitched], the strength of that feeling drops — not metaphorically; in measurable autonomic-nervous-system terms.
+Lieberman et al. (2007), Hariri et al. (2000), and a substantial downstream imaging-and-clinical literature found that people who name an emotion react to it less strongly. Those studies had people put their own reactions, or faces in photos, into words. Having a salesperson name your feeling for you is a different thing, and I found no study of it.
 
-The naming is what does the work. Saying "you might be feeling pushed" reduces the pushed-feeling. Saying nothing about the pushed-feeling, or trying to argue against it, leaves it intact or strengthens it.
+The bet is that saying "you might be feeling pushed" takes some of the push out. Watch the buyer's next sentence to see whether it did.
 
-This is the mechanism that lets the accusation audit work even when the AE's read of the buyer's state is partially wrong — naming the candidate state shows the buyer that the AE is *trying* to surface their state, which is itself a credibility-deposit.
+It may help even when the AE's read of the buyer is partly wrong, because naming the candidate state shows the buyer that the AE is *trying* to surface their state, which is itself a credibility-deposit.
 
 ---
 
