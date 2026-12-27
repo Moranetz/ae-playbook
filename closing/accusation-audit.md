@@ -38,21 +38,19 @@ This is the **paradoxical-intervention** mechanism (Frankl 1955, Watzlawick 1974
 
 ## Mechanism #3 — Commitment-consistency inoculation
 
-After the audit, the buyer either confirms or denies the audited concerns. Either response strengthens the deal:
+After the audit, the buyer either confirms or denies the audited concerns. Either answer tells you something:
 
 - **Confirms.** The buyer surfaces the real objection in their own words. Now the objection is on the table where it can be addressed. The buyer cannot later retreat to "I was just thinking about it" because they've already named the substantive concern.
 - **Denies.** *"No, that's not it — it's actually [DIFFERENT CONCERN]"* — the buyer has now done the discovery work for you. The actual blocker is named.
 - **Confirms then denies.** *"Some of that's fair, but actually the main thing is [REAL CONCERN]"* — the audit has surfaced both the secondary and the primary concerns. This is the highest-information outcome.
 
-In all three cases, the buyer has now committed publicly to a stated reason. Cialdini's commitment-consistency principle (1984) makes it socially costly for the buyer to later contradict that stated reason. This is not manipulation; it is the structural property of having had an honest conversation about what's actually live.
+In all three cases the buyer has given a reason out loud. Cialdini (1984) argues that people try to stay consistent with what they've said, so they may be slower to drop it later. They can also just change their mind.
 
 ---
 
-## Mechanism #4 — Status inversion
+## Mechanism #4 — Who is chasing whom
 
-The accusation audit inverts the status dynamic in a stalled deal. Normally the AE is in the supplicant position — chasing the deal, asking for the meeting, hoping for the close. The audit moves the AE into the **observer** position — naming the dynamics, surfacing what's true, willing to be wrong out loud.
-
-Status-inversion is empirically powerful in negotiation contexts (Galinsky et al. 2006; Tiedens & Fragale 2003). The party that occupies the observer position controls the frame of the conversation. The accusation audit is one of the cleanest ways to claim the observer position.
+In a stalled deal you are usually the one asking for the meeting and hoping for a yes. Saying the awkward thing first changes your part in the conversation, because you're describing what's going on and are willing to be wrong about it. That's how I think about it. I don't have a study that shows it.
 
 ---
 
@@ -102,12 +100,10 @@ Three audited concerns. Each one specific. The closing question asks the buyer t
 
 If the audit surfaces a concern you can address, address it. If it surfaces a concern you cannot address, **say so honestly.** *"You're right — we can't [SPECIFIC THING] in this version. The roadmap for that is [HONEST TIMELINE]. The way other customers in your shape worked around it for the first 6 months was [WORKAROUND]."*
 
-Honesty about limitations is the credibility move that pays for itself across the entire relationship. AEs who can name what their product doesn't do close more deals than AEs who cannot, holding constant for product quality. The mechanism is direct: buyers run a fast credibility filter on AEs' claims, and an AE who concedes one limitation gets credibility-credit applied to all of their other claims (Cialdini contrast principle, 1984).
+Honesty about limitations is the credibility move that pays for itself across the entire relationship. The idea is that a buyer who hears you admit one weakness will give more weight to the rest of what you say. I haven't got numbers for that in sales.
 
 ---
 
-## Where this leaves the literature
+## Where this leaves the evidence
 
-Accusation audit is one of Voss's central techniques. The peer-reviewed academic literature on the exact technique is thin (it's a hostage-negotiation move imported into sales). The adjacent literatures — affect labeling, reactance, commitment-consistency, paradoxical intervention, status dynamics — provide independent mechanism support for the move.
-
-The [closing-evidence-atlas](https://github.com/Moranetz/closing-evidence-atlas) does not yet classify accusation audit in its 39-technique taxonomy. The next-iteration taxonomy expansion will fold it in. When the Atlas's Phase 3 meta-analysis runs, the move's evidence base will sharpen — until then, deploy with appropriate operator-confidence and academic-humility.
+The accusation audit comes from hostage negotiation and was carried into sales. I found no experiment that tests it there. The research above is about related things, so it explains why the move might work and can't show that it does. My [closing-evidence-atlas](https://github.com/Moranetz/closing-evidence-atlas) doesn't cover it.

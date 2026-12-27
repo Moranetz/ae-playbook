@@ -119,13 +119,10 @@ The deal closes when all five appraisals resolve favorably in the same week. The
 
 ---
 
-## What the empirical literature actually says
+## What this rests on
 
-Most of the multi-threading literature is practitioner-canonical (Adamson, Dixon, Gartner / CEB survey research) rather than RCT-based. The mechanism-evidence I'm leaning on for each role is from adjacent literatures:
+Mostly on books and surveys by people who sell for a living. I haven't found an experiment that tests working several people in a deal at once.
 
-- **Economic buyer loss-weighting** — Kahneman & Tversky (1979) prospect theory; meta-analyses of loss-aversion (Tom et al. 2007, Gächter et al. 2007) put the loss-coefficient at ~2.0 for monetary decisions.
-- **Affect labeling of blocker concerns** — Lieberman et al. (2007) imaging study; multiple downstream replications in clinical contexts.
-- **Champion ammunition / internal selling** — Adamson & Dixon (2011) survey; consistent with broader social-network influence literature (Christakis & Fowler 2009).
-- **Mobilizer convening** — Gartner CEB buying-committee research, not yet RCT-replicated.
-
-When the [Atlas](https://github.com/Moranetz/closing-evidence-atlas) completes, several of the claims in this document will be either reinforced or revised. Multi-threading itself is not in the Atlas's scope (the Atlas audits *closing-technique* effect sizes, not committee-management heuristics), but the underlying mechanism claims will sharpen as the audit completes.
+- **Mobilizers and buying committees** come from Adamson, Dixon and the CEB (now Gartner) surveys. Surveys show what good salespeople say they do. They can't show that it caused the sale.
+- **The economic buyer fearing a loss** comes from prospect theory (Kahneman and Tversky, 1979), which was built on gambles with small stakes. It's a reason to ask what a mistake would cost them. It doesn't mean that wording things as a loss sells better, and reviews of that wording find little or no difference.
+- **Naming a blocker's concern** borrows from studies where people put their own feelings into words. In a deal, you're naming someone else's, which I haven't seen tested.

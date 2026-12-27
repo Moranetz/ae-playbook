@@ -1,6 +1,6 @@
 # SPIN vs Sandler vs Voss vs Challenger
 
-> When each major discovery framework outperforms the others, and the empirical evidence — or lack of it — backing the claim. Read with the epistemic discount the [Atlas](https://github.com/Moranetz/closing-evidence-atlas) recommends.
+> When each major discovery framework outperforms the others, and the empirical evidence — or lack of it — backing the claim. Most of it is judgment, because little of this has been tested in real sales.
 
 ---
 
@@ -9,8 +9,8 @@
 | Framework | Author | Year | Core move | Empirical status |
 | --- | --- | --- | --- | --- |
 | **SPIN** | Neil Rackham | 1988 | Situation → Problem → Implication → Need-payoff question cadence | Rackham's IBM-era observational data is the original evidence base. Two Atlas searches found no direct test of the implication or need-payoff questions |
-| **Sandler** | David Sandler | 1996 | "Pain funnel" — progressive cost-articulation questions | No peer-reviewed RCT evidence. Strong practitioner-consensus track record over 30+ years |
-| **Voss / Black Swan** | Chris Voss | 2016 | Calibrated open-ended questions, labels, mirrors, accusation audits | Originates in hostage-negotiation case study, not commercial sales RCTs. Mechanism (open-ended-question lift on substantive-reply rate) has adjacent-literature support in motivational interviewing |
+| **Sandler** | David Sandler | 1996 | "Pain funnel" — progressive cost-articulation questions | No peer-reviewed RCT evidence. Widely taught, which isn't the same as tested |
+| **Voss / Black Swan** | Chris Voss | 2016 | Calibrated open-ended questions, labels, mirrors, accusation audits | Originates in hostage-negotiation case study, not commercial sales RCTs. Open questions are also used in motivational interviewing, a counselling method |
 | **Challenger** | Dixon & Adamson | 2011 | Teach → Tailor → Take Control. Commercial-insight question pattern | CEB / Gartner survey data backs the framework. No published RCT |
 
 ---
@@ -37,9 +37,9 @@ Sandler is the framework of choice when:
 - The buyer is conditioned to vendor-led conversations and Sandler's *up-front-contract* / *pain-budget-decision* structure inverts that conditioning.
 - The salesperson is early-career and needs a rigid framework that reduces decision-load during the call.
 
-Sandler's *up-front contract* — explicitly negotiating the call's agenda and outcome at the start — is empirically under-studied but mechanistically robust. It does two things at once: (a) reduces buyer reactance by giving them control over the call structure; (b) commits the buyer to a decision-outcome by the end of the call, which converts neutral-positive calls into either signed-next-step calls or honest-no calls — both of which clear the pipeline.
+Sandler's *up-front contract* — explicitly negotiating the call's agenda and outcome at the start — hasn't been studied much. The reasoning behind it is that a buyer who helped set the agenda is less likely to resist it, and that agreeing up front to end with a decision gets you a next step or an honest no.
 
-Sandler's weakness is its strength. The rigidity that helps new AEs becomes a constraint for experienced operators. By year three, most Sandler-trained AEs run a hybrid: Sandler's up-front contract, SPIN's Implication moves, Voss's calibrated questions in the middle.
+Sandler's weakness is its strength. The rigidity that helps new AEs becomes a constraint for experienced operators. You can keep the up-front contract and borrow the rest from SPIN and Voss.
 
 ---
 
@@ -51,9 +51,9 @@ Voss is the framework of choice when:
 - The deal involves real adversarial negotiation (price negotiation under genuine constraint, multi-vendor competitive evaluation, late-stage objection handling).
 - The salesperson has the emotional regulation to deploy Voss's labels and mirrors without the move reading as automation.
 
-Voss's empirical weakness: most of the canonical examples are hostage-negotiation cases, which involve **negative-sum bargaining** (one side's gain is the other's loss). Commercial sales is **positive-sum** when the deal is well-fit, which means the Voss frame can over-rotate to scarcity and zero-sum framing in contexts where collaboration is the actual mode.
+Voss's empirical weakness: most of the canonical examples are hostage-negotiation cases, where the two sides want opposite things. A sale that fits leaves both sides better off, so his approach can make a friendly conversation feel like a standoff.
 
-The accusation audit — pre-naming the buyer's likely objection before they raise it — is empirically strong in adjacent literatures (paradoxical-intervention; therapeutic communication) but again under-studied in sales RCTs. See [`../closing/accusation-audit.md`](../closing/accusation-audit.md).
+The accusation audit — pre-naming the buyer's likely objection before they raise it — is a guess. I found no experiment that tests it in a sale. See [`../closing/accusation-audit.md`](../closing/accusation-audit.md).
 
 ---
 
@@ -83,16 +83,10 @@ No single framework wins all conditions. The mechanism-literate operator runs a 
 6. **Voss accusation audit + pre-mortem** in Phase 4 to surface close-blockers.
 7. **Back-brief** to close. (See [`framework.md`](framework.md) for the back-brief structure.)
 
-The hybrid is what experienced AEs run by year three regardless of which framework they were originally trained on. The [framework.md](framework.md) document is the explicit version of the hybrid.
+This mix is my own judgment. [framework.md](framework.md) lays it out question by question.
 
 ---
 
-## What the Atlas will tell us when it completes
+## What would change this page
 
-The [closing-evidence-atlas](https://github.com/Moranetz/closing-evidence-atlas) is currently at Phase 1 + Phase 2 pilot + Phase 3 pilot. When the full meta-analysis completes, three findings will materially update this document:
-
-- **Which of the SPIN moves survive Bayesian random-effects pooling.** If Implication has even 5 eligible studies and credibly excludes zero in 80%+ of multiverse specifications, the evidence for the move gets much better.
-- **Whether anchoring (Voss's range-anchor move) survives.** The study's first effect sizes, including anchoring, were withdrawn in December 2026. It has to be redone before it can answer this.
-- **Whether the framing techniques (gain-framing, loss-framing) survive publication-bias adjustment** (Egger, PET-PEESE, three-parameter selection). The first pooled framing results are withdrawn too, because they counted the same studies for both sides.
-
-When those results land, the framework in this document gets revised against them. That is the whole point of the audit.
+My [closing-evidence-atlas](https://github.com/Moranetz/closing-evidence-atlas) was meant to settle some of it. Its first effect sizes, including the ones for anchoring and for gain and loss framing, were withdrawn in December 2026 because of errors in how they were worked out. Until that's redone, a direct test of any of these questions in real sales calls would tell you more than this page can.

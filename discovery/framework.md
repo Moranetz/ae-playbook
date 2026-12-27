@@ -86,9 +86,9 @@ Two searches for the [Atlas](https://github.com/Moranetz/closing-evidence-atlas)
 
 - *Direct decision-process questions*. "Who else weighs in on a decision like this at [COMPANY]?"
 - *Calibrated questions* (Voss). "How does a decision like this typically move through [COMPANY]?"
-- *Pre-mortem questions* (Klein 2007 — the most underused move in the playbook). "If we're sitting here in 90 days and the deal hasn't closed, what's the most likely reason?"
+- *Pre-mortem questions* (borrowed from Klein, 2007). "If we're sitting here in 90 days and the deal hasn't closed, what's the most likely reason?"
 
-**Mechanism note.** The pre-mortem (Klein 2007) is empirically the single highest-value discovery question by reply-content density. Buyers cannot lie convincingly when asked to forecast their own deal's failure mode — the cognitive load of constructing a plausible failure path forces them to surface the real blockers. The technique borrows from decision-research (Klein) more than from sales-research, which is why it's underused in practitioner training.
+**Mechanism note.** The pre-mortem comes from Gary Klein (2007), who suggested it for project teams: imagine the plan has failed, then say why. Asking a buyer to do it is my borrowing. I like it because explaining an imagined failure is easier than criticizing you to your face. A buyer can still be polite or vague, and I haven't seen it tested on sales calls.
 
 **The structural pattern.** Direct → calibrated → pre-mortem. Three moves. The pre-mortem is the discovery question that converts an interested buyer into a buyer whose blockers you can address before they fire.
 
