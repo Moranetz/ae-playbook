@@ -1,7 +1,5 @@
 # Sales playbook for founders
 
-The question that makes a first sales call feel comfortable is usually the one you should stop asking.
-
 "Walk me through how this works today" is easy to ask and pleasant to answer. You could fill a call with it. The playbook allows about three, then moves you on to what the problem costs and what happens if nobody fixes it, which is where people get uncomfortable and you find out if there's a sale.
 
 It's for founders with a call on Thursday who have never sold anything. There are ten cold emails, nine to avoid, 14 objections, and a map of who else has to say yes when one friendly person goes quiet.
